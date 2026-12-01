@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN" class="chatgpt-theme" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <title>复杂内容测试</title>
+  </head>
+  <body>
+    <div data-app-shell-active-page="true">
+      <main>
+        <div class="thread-scroll-container" data-testid="thread-scroll-container">
+          <div data-chatgpt-search-unit-key="rich-fixture:0:user">
+            <div data-user-message-bubble>
+              <p>请展示一下复杂内容。</p>
+            </div>
+            <div data-message-attachment>
+              <a download="需求.pdf" href="https://cdn.example.com/req.pdf">需求.pdf</a>
+            </div>
+          </div>
+
+          <div
+            data-chatgpt-search-unit-key="rich-fixture:2:assistant"
+            data-talvt-turn-state="complete"
+          >
+            <h4 class="sr-only"><span>ChatGPT 说：</span></h4>
+
+            <div data-markdown-text-style="assistant-message">
+              <p>
+                这是一段带
+                <img alt="行内图" src="https://cdn.example.com/inline.png" />
+                的正文。
+              </p>
+
+              <figure>
+                <img alt="生成图" src="https://cdn.example.com/gen.png" />
+                <figcaption>图 1 生成图</figcaption>
+              </figure>
+
+              <p><img alt="内联数据图" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" /></p>
+
+              <div data-markdown-table>
+                <table>
+                  <thead>
+                    <tr><th>类型</th><th>示例</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>图片</td><td><img alt="单元格图" src="https://cdn.example.com/cell.png" /></td></tr>
+                    <tr><td>视频</td><td>支持</td></tr>
+                  </tbody>
+                </table>
+                <div class="group/block-actions pointer-events-none absolute end-0 top-0">
+                  <button type="button">复制表格</button><span>操作</span>
+                </div>
+              </div>
+
+              <p>
+                公式：<span class="katex"
+                  ><span class="katex-mathml"
+                    ><math
+                      ><semantics
+                        ><annotation encoding="application/x-tex">x^2</annotation></semantics
+                      ></math
+                    ></span
+                  ><span class="katex-html">x2</span></span
+                >
+                结束。
+              </p>
+
+              <div class="katex-display">
+                <span class="katex"
+                  ><span class="katex-mathml"
+                    ><math
+                      ><semantics
+                        ><annotation encoding="application/x-tex">\int_0^1 x\,dx</annotation></semantics
+                      ></math
+                    ></span
+                  ><span class="katex-html">∫</span></span
+                >
+              </div>
+
+              <div contenteditable="true" role="textbox">
+                <h3>可编辑文稿</h3>
+                <p>用户可以修改这段文字。</p>
+              </div>
+
+              <p>
+                <video src="https://cdn.example.com/demo.mp4" title="功能演示"></video>
+              </p>
+              <iframe title="交互图表" src="https://cdn.example.com/widget"></iframe>
+              <canvas aria-label="趋势图"></canvas>
+              <p><a download="报告.pdf" href="https://cdn.example.com/report.pdf">报告.pdf</a></p>
+
+              <div data-markdown-copy="exclude">
+                <p>这段正文不应被当成操作栏跳过。</p>
+              </div>
+            </div>
+
+            <div data-dil-response="1" aria-label="能力对比组件">
+              <div>组件内部不可读</div>
+            </div>
+            <div class="mt-2">
+              <img alt="正文外图片" src="https://cdn.example.com/outside.png" />
+            </div>
+            <div class="avatar"><img src="data:image/jpeg;base64,AAAA" /></div>
+            <iframe
+              hidden
+              title="DIL execution sandbox"
+              src="https://cdn.platform.openai.com/deployments/dil/v15/runner.html"
+            ></iframe>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "AI 对话决策摘要",
+  "version": "1.0.1",
+  "description": "在 ChatGPT / DeepSeek / Gemini / 豆包 / 智谱清言 / 千问网页端划词标注态度，自动沉淀决策，并导出可被新对话直接继承的 Markdown 上下文（支持多段对话接续累积与按会话清理本地数据）；支持跨 AI 新标签页挂载。全部数据仅保存在本地。",
+  "minimum_chrome_version": "110",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "AI 对话决策摘要（Ctrl+Shift+S 展开/收起）",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "commands": {
+    "toggle-panel": {
+      "suggested_key": { "default": "Ctrl+Shift+S", "mac": "Command+Shift+S" },
+      "description": "展开/收起决策摘要面板"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*",
+        "https://chat.deepseek.com/*",
+        "https://gemini.google.com/*",
+        "https://www.doubao.com/*",
+        "https://doubao.com/*",
+        "https://chatglm.cn/*",
+        "https://www.qianwen.com/*",
+        "https://qianwen.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

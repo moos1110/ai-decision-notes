@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <title>云电脑模式 - 豆包</title>
+  </head>
+  <body>
+    <div id="root">
+      <div id="chat-route-layout" data-testid="chat-route-layout">
+        <main data-container-name="main">
+          <div class="conversation-header">
+            <div data-conversation-title-text="true">云电脑模式</div>
+          </div>
+          <div data-testid="message-list" class="v_list">
+            <div>
+              <div class="scroller v_list_scroller-CLOUD">
+                <div class="scroller_content">
+                  <div class="list_items">
+                    <div class="v_list_row" style="--vlist-row-transform-y: 0px">
+                      <div data-testid="union_message">
+                        <div data-testid="message-block-container">
+                          <div data-testid="send_message" data-message-role="user">
+                            <div data-testid="message_content" data-message-id="70000000000000001">
+                              <div data-plugin-identifier="block_type:10000">
+                                <div data-testid="message_text_content" data-streaming="false">
+                                  <div>还有一层没讲完。</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="v_list_row" style="--vlist-row-transform-y: 120px">
+                      <div data-testid="union_message">
+                        <div data-testid="message-block-container">
+                          <div data-testid="receive_message" data-message-role="assistant">
+                            <div data-testid="message_content" data-message-id="70000000000000002">
+                              <div data-plugin-identifier="block_type:10040">
+                                <div data-message-selection-module="thinking_progress">思考内容不应导出</div>
+                              </div>
+                              <div data-plugin-identifier="block_type:10000">
+                                <div data-testid="message_text_content" data-streaming="false">
+                                  <p>第一段：文本样式。</p>
+                                </div>
+                              </div>
+                              <div data-plugin-identifier="block_type:10000">
+                                <div data-testid="message_text_content" data-streaming="false">
+                                  <h1>一级标题</h1>
+                                </div>
+                              </div>
+                              <div data-plugin-identifier="block_type:10000">
+                                <div data-testid="message_text_content" data-streaming="false">
+                                  <h2>二级标题</h2>
+                                  <p>第二段正文。</p>
+                                </div>
+                              </div>
+                              <div data-plugin-identifier="block_type:10017">
+                                <iframe title="Doubao app content" src="https://www.doubao.com/sandbox.html"></iframe>
+                              </div>
+                              <div data-plugin-identifier="block_type:10020" data-testid="super-task-product">
+                                产物文件卡
+                              </div>
+                              <div data-plugin-identifier="block_type:10084">
+                                <div data-testid="mdbox_image">
+                                  <img alt="云电脑图片" src="https://cdn.example.com/cloud.png" />
+                                </div>
+                              </div>
+                              <div data-plugin-identifier="block_type:10091" data-testid="preamble-elapsed">
+                                共用时 1 分 20 秒
+                              </div>
+                              <div data-testid="message_action_bar"><button type="button">复制</button></div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="input-engine-container" data-testid="chat_input" data-input-engine-input-id="primary">
+            <button type="button" data-testid="chat_input_action_mode">云电脑</button>
+            <div data-testid="chat_input_input">
+              <div class="tiptap ProseMirror" contenteditable="true"><p data-placeholder="发消息"></p></div>
+            </div>
+            <div data-testid="chat_input_send_button">发送</div>
+          </div>
+        </main>
+      </div>
+      <div data-testid="create_conversation_button"><div role="button">新对话</div></div>
+      <div id="mode-menu" role="menu">
+        <div role="menuitem">对话</div>
+        <div role="menuitem">云电脑</div>
+      </div>
+    </div>
+  </body>
+</html>

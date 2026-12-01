@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <title>背包系统设计 - ChatGPT</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 0; padding: 16px 24px 320px; background: #1b1b1b; color: #e8e8e8; }
+      button { margin-bottom: 16px; }
+      form { border: 1px solid #333; border-radius: 8px; padding: 8px; margin-top: 16px; }
+      .ProseMirror { min-height: 40px; outline: none; }
+      [data-composer-attachments] { display: flex; gap: 6px; flex-wrap: wrap; }
+      [data-composer-attachments] > div { padding: 2px 6px; border: 1px solid #4a5560; border-radius: 4px; font-size: 12px; }
+      input[type="file"] { display: none; }
+    </style>
+  </head>
+  <body>
+    <button id="new-chat" aria-label="新聊天" data-testid="create-new-chat-button">新聊天</button>
+
+    <div class="thread-scroll-container" id="thread" style="overflow-y: auto; max-height: 60vh">
+      <div
+        data-chatgpt-search-unit-key="conv-old-0001:0:user"
+        data-chatgpt-search-message-ids="u1"
+        data-turn-key="turn-u1"
+      >
+        <div data-user-message-bubble="true">
+          <div class="whitespace-pre-wrap">旧会话：帮我把背包系统整理成结论。</div>
+        </div>
+      </div>
+      <div
+        data-chatgpt-search-unit-key="conv-old-0001:2:assistant"
+        data-chatgpt-search-message-ids="a1"
+        data-turn-key="turn-a1"
+      >
+        <div data-markdown-text-style="assistant-message">
+          <p>旧会话的回答：建议使用固定格子 + 同类堆叠。</p>
+        </div>
+      </div>
+
+      <form
+        data-chatgpt-composer=""
+        data-composer-placement="thread"
+        data-above-composer-conversation-id="chatgpt:conv-old-0001"
+        data-map-composer-conversation="conv-old-0001"
+      >
+        <div class="ProseMirror" contenteditable="true" role="textbox"></div>
+        <div data-composer-attachments=""></div>
+        <input type="file" accept="image/*" aria-label="添加照片" multiple />
+        <input type="file" aria-label="附加文件" multiple />
+      </form>
+    </div>
+
+    <form
+      id="home-composer"
+      data-chatgpt-composer=""
+      data-composer-placement="home"
+      data-above-composer-conversation-id="chatgpt:local-chatgpt:spa-test"
+      style="display: none"
+    >
+      <div class="ProseMirror" contenteditable="true" role="textbox"></div>
+      <div data-composer-attachments=""></div>
+      <input type="file" accept="image/*" aria-label="添加照片" multiple />
+      <input type="file" aria-label="附加文件" multiple />
+    </form>
+
+    <script>
+      (function () {
+        var params = new URLSearchParams(location.search);
+        var mode = params.get('mode') || 'late';
+        var delay = Number(params.get('delay') || 3000);
+
+        function showHome() {
+          var thread = document.getElementById('thread');
+          if (thread) thread.remove();
+          var home = document.getElementById('home-composer');
+          if (home) home.style.display = '';
+        }
+
+        // 直接从 '/' 打开时，页面本来就应该是"新对话"状态
+        if (location.pathname === '/') showHome();
+
+        var button = document.getElementById('new-chat');
+        button.addEventListener('click', function () {
+          if (mode === 'noop') return; // 按钮失效：URL 与 DOM 都不动
+          history.pushState({}, '', '/');
+          if (mode === 'instant') showHome();
+          else if (mode === 'late') setTimeout(showHome, delay);
+          // broken: 只改 URL，不换 DOM（复现竞态）
+        });
+
+        // 模拟站点接受附件：change 之后在对应 form 内出现 chip
+        document.addEventListener(
+          'change',
+          function (event) {
+            var input = event.target;
+            if (!(input instanceof HTMLInputElement) || input.type !== 'file') return;
+            var file = input.files && input.files[0];
+            if (!file) return;
+            var form = input.closest('form');
+            var box = form && form.querySelector('[data-composer-attachments]');
+            if (!box) return;
+            var chip = document.createElement('div');
+            chip.textContent = file.name;
+            box.appendChild(chip);
+            // 真实站点在上传处理器里清空 value（允许重选同一文件），files 会一起被清掉
+            input.value = '';
+          },
+          true,
+        );
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.shots/
+.e2e-tmp/
+dist/
+release/
+ai-decision-notes-*.zip

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN" class="light-theme">
+  <head>
+    <meta charset="utf-8" />
+    <title>功能介绍与服务指引 - Google Gemini</title>
+  </head>
+  <body>
+    <div class="content-container">
+      <main class="chat-app">
+        <chat-window class="lm-canvas-styling">
+          <div class="xap-uploader-dropzone chat-container" file-drop-zone="!inGemsMode" chatcontaineranchor>
+            <chat-window-content>
+              <div id="chat-history" class="chat-history-scroll-container">
+                <infinite-scroller data-test-id="chat-history-container" class="chat-history">
+                  <div class="conversation-container" id="8f6f861e7a50cd46">
+                    <user-query>
+                      <user-query-content>
+                        <div class="query-content" id="user-query-content-1">
+                          <div class="query-text">
+                            <h5 class="cdk-visually-hidden screen-reader-user-query-label">你说 告诉我你可以干什么？</h5>
+                            <p class="query-text-line"><span>告诉我你可以干什么？</span></p>
+                          </div>
+                        </div>
+                      </user-query-content>
+                    </user-query>
+
+                    <model-response>
+                      <response-container>
+                        <div class="response-container">
+                          <div class="presented-response-container">
+                            <div class="response-container-content">
+                              <div class="response-content">
+                                <model-response-content>
+                                  <structured-content-container>
+                                    <div class="container">
+                                      <message-content id="message-content-id-r_c2489267f2f4923b">
+                                        <div class="markdown markdown-main-panel" aria-busy="false">
+                                          <p>我可以帮你处理很多事情。</p>
+                                          <code-block>
+                                            <div class="code-block-decoration header-formatted">
+                                              <span>Python</span>
+                                              <button type="button">复制</button>
+                                            </div>
+                                            <pre><code data-test-id="code-content">print("hi")</code></pre>
+                                          </code-block>
+                                          <table-block>
+                                            <div class="table-block">
+                                              <table>
+                                                <thead><tr><th>A</th><th>B</th></tr></thead>
+                                                <tbody><tr><td>1</td><td>2</td></tr></tbody>
+                                              </table>
+                                              <div class="table-footer" hide-from-message-actions>更多选项</div>
+                                            </div>
+                                          </table-block>
+                                          <single-image>
+                                            <div class="image-container" data-full-size-image-uri="https://cdn.example.com/gemini.png">
+                                              <button class="image-button" type="button">
+                                                <img alt="示意图" src="https://cdn.example.com/gemini.png" />
+                                              </button>
+                                              <div class="hero-caption">图 1 示意图</div>
+                                            </div>
+                                          </single-image>
+                                        </div>
+                                      </message-content>
+                                    </div>
+                                  </structured-content-container>
+                                </model-response-content>
+                                <div class="response-footer gap complete"><sources-list></sources-list></div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </response-container>
+                    </model-response>
+                  </div>
+
+                  <div class="conversation-container" id="882e02e25de50d8b">
+                    <user-query>
+                      <user-query-content>
+                        <div class="query-content">
+                          <div class="query-text"><p class="query-text-line"><span>第二个问题</span></p></div>
+                        </div>
+                      </user-query-content>
+                    </user-query>
+                    <model-response>
+                      <response-container>
+                        <div class="response-container">
+                          <div class="presented-response-container">
+                            <div class="response-container-content">
+                              <div class="response-content">
+                                <model-response-content>
+                                  <structured-content-container>
+                                    <div class="container">
+                                      <message-content id="message-content-id-r_882e02e25de50d8b">
+                                        <div class="markdown markdown-main-panel" aria-busy="false">
+                                          <p>第二段回复。</p>
+                                        </div>
+                                      </message-content>
+                                    </div>
+                                  </structured-content-container>
+                                </model-response-content>
+                                <div class="response-footer gap complete"></div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </response-container>
+                    </model-response>
+                  </div>
+                </infinite-scroller>
+              </div>
+
+              <input-container>
+                <div class="input-area-container">
+                  <file-drop-indicator data-filedrop-id="chat-window-input-container"></file-drop-indicator>
+                  <input-area-v2>
+                    <div class="input-area">
+                      <fieldset class="input-area-fieldset" role="none">
+                        <div class="text-input-field simplified-input-area" xapfileselectordropzone>
+                          <rich-textarea>
+                            <div class="ql-editor" contenteditable="true" role="textbox" aria-label="为 Gemini 输入提示">
+                              <p><br /></p>
+                            </div>
+                            <div class="ql-clipboard" contenteditable="true" tabindex="-1"></div>
+                          </rich-textarea>
+                        </div>
+                      </fieldset>
+                    </div>
+                  </input-area-v2>
+                </div>
+              </input-container>
+            </chat-window-content>
+          </div>
+        </chat-window>
+      </main>
+    </div>
+    <div data-test-id="new-chat-button">
+      <a href="https://gemini.google.com/app" aria-label="发起新对话"><span class="title-text">发起新对话</span></a>
+    </div>
+  </body>
+</html>

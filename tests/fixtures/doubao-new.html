@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <title>豆包</title>
+  </head>
+  <body>
+    <div id="root">
+      <div id="chat-route-layout" data-testid="chat-route-layout">
+        <main data-container-name="main">
+          <div data-testid="message-list" class="v_list">
+            <div><div class="scroller v_list_scroller-NEW"><div class="scroller_content"><div class="list_items"></div></div></div></div>
+          </div>
+          <div id="input-engine-container" data-testid="chat_input" data-input-engine-input-id="primary">
+            <input class="hidden" multiple type="file" accept=".pdf,.txt,.md,.docx" />
+            <button type="button" data-testid="chat_input_action_mode">对话</button>
+            <div data-testid="chat_input_input">
+              <div class="tiptap ProseMirror" contenteditable="true"><p data-placeholder="发消息"></p></div>
+            </div>
+          </div>
+        </main>
+      </div>
+      <div data-testid="create_conversation_button"><div role="button">新对话</div></div>
+    </div>
+  </body>
+</html>

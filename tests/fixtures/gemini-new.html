@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN" class="light-theme">
+  <head>
+    <meta charset="utf-8" />
+    <title>Google Gemini</title>
+  </head>
+  <body>
+    <div class="content-container">
+      <main class="chat-app">
+        <chat-window class="lm-canvas-styling">
+          <div class="xap-uploader-dropzone chat-container" file-drop-zone="!inGemsMode" chatcontaineranchor>
+            <chat-window-content>
+              <div id="chat-history" class="chat-history-scroll-container">
+                <infinite-scroller data-test-id="chat-history-container" class="chat-history"></infinite-scroller>
+              </div>
+              <input-container>
+                <div class="input-area-container is-zero-state">
+                  <file-drop-indicator data-filedrop-id="chat-window-input-container"></file-drop-indicator>
+                  <input-area-v2>
+                    <div class="input-area is-zero-state" data-node-type="input-area">
+                      <fieldset class="input-area-fieldset" role="none">
+                        <div class="text-input-field simplified-input-area" xapfileselectordropzone>
+                          <rich-textarea>
+                            <div class="ql-editor" contenteditable="true" role="textbox" aria-label="为 Gemini 输入提示">
+                              <p><br /></p>
+                            </div>
+                            <div class="ql-clipboard" contenteditable="true" tabindex="-1"></div>
+                          </rich-textarea>
+                        </div>
+                      </fieldset>
+                    </div>
+                  </input-area-v2>
+                </div>
+              </input-container>
+            </chat-window-content>
+          </div>
+        </chat-window>
+      </main>
+    </div>
+    <div data-test-id="new-chat-button">
+      <a href="https://gemini.google.com/app" aria-label="发起新对话"><span class="title-text">发起新对话</span></a>
+    </div>
+  </body>
+</html>

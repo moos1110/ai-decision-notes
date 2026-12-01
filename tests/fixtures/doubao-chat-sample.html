@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <title>功能介绍 - 豆包</title>
+  </head>
+  <body>
+    <div id="root">
+      <div id="chat-route-layout" data-testid="chat-route-layout">
+        <main data-container-name="main">
+          <div class="conversation-header">
+            <div data-conversation-title-text="true">功能介绍</div>
+          </div>
+          <div data-testid="message-list" class="v_list">
+            <div>
+              <div class="scroller v_list_scroller-TEST">
+                <div class="scroller_content">
+                  <div class="list_items">
+                    <div class="v_list_row" style="--vlist-row-transform-y: 0px">
+                      <div data-testid="union_message">
+                        <div data-testid="message-block-container">
+                          <div data-testid="send_message" data-message-role="user">
+                            <div data-testid="message_content" data-message-id="63311711316681986">
+                              <div data-plugin-identifier="block_type:10000">
+                                <div data-testid="message_text_content" data-streaming="false">
+                                  <div>告诉我你可以干什么？</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="v_list_row" style="--vlist-row-transform-y: 120px">
+                      <div data-testid="union_message">
+                        <div data-testid="message-block-container">
+                          <div data-testid="receive_message" data-message-role="assistant">
+                            <div data-testid="message_content" data-message-id="63311711316685826">
+                              <div data-plugin-identifier="block_type:10040" data-message-selection-module="thinking_progress">
+                                <div data-thinking-box="true">已完成思考</div>
+                              </div>
+                              <div data-plugin-identifier="block_type:10000">
+                                <div data-testid="message_text_content" data-streaming="false">
+                                  <h3>知识科普与信息查询</h3>
+                                  <ul><li>解答自然科学</li></ul>
+                                </div>
+                              </div>
+                              <div data-plugin-identifier="block_type:10000">
+                                <div data-testid="message_text_content" data-streaming="false">
+                                  <p>第二段正文。</p>
+                                  <div class="code-area">
+                                    <div class="header-wrapper" data-copy-ignore="true">
+                                      <div class="text">python</div>
+                                      <div data-testid="code-block-copy">复制</div>
+                                    </div>
+                                    <div class="content">
+                                      <pre class="language-python"><code class="language-python">print("hi")</code></pre>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <div data-plugin-identifier="block_type:10084">
+                                <div data-testid="mdbox_image">
+                                  <img alt="示意图" src="https://cdn.example.com/doubao.png" />
+                                </div>
+                              </div>
+                              <div data-plugin-identifier="block_type:10091" data-testid="preamble-elapsed">
+                                共用时 2 分 16 秒
+                              </div>
+                              <div data-testid="message_action_bar">
+                                <button type="button">复制</button><button type="button">点赞</button>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="input-engine-container" data-testid="chat_input" data-input-engine-input-id="primary">
+            <input class="hidden" multiple type="file" accept=".pdf,.txt,.md,.docx" />
+            <button type="button" data-testid="chat_input_action_mode">对话</button>
+            <div data-testid="chat_input_input">
+              <div class="tiptap ProseMirror" contenteditable="true"><p data-placeholder="发消息"></p></div>
+            </div>
+            <div data-testid="chat_input_send_button">发送</div>
+          </div>
+        </main>
+      </div>
+      <div data-testid="create_conversation_button"><div role="button">新对话</div></div>
+    </div>
+  </body>
+</html>

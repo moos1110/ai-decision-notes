@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <title>背包系统设计 - ChatGPT</title>
+  </head>
+  <body>
+    <!-- 经典 ChatGPT DOM：没有 data-chatgpt-search-*，只有 data-message-author-role + .markdown -->
+    <div class="thread-scroll-container" style="overflow-y: auto; height: 420px">
+      <main>
+        <article data-testid="conversation-turn-1">
+          <div data-message-author-role="user" data-message-id="legacy-u1">
+            <div class="whitespace-pre-wrap">第一问：帮我设计一个背包系统，要考虑格子和负重。</div>
+          </div>
+        </article>
+
+        <article data-testid="conversation-turn-2">
+          <div data-message-author-role="assistant" data-message-id="legacy-a1">
+            <div class="markdown">
+              <p>建议使用 <strong>固定格子 + 同类堆叠</strong> 的方案。</p>
+              <ul>
+                <li>格子数量固定，视觉上更好理解</li>
+                <li>同类道具可堆叠，减少占位</li>
+              </ul>
+              <pre><code class="language-ts">type Slot = { itemId: string; count: number };</code></pre>
+            </div>
+          </div>
+        </article>
+
+        <article data-testid="conversation-turn-3">
+          <div data-message-author-role="user" data-message-id="legacy-u2">
+            <div class="whitespace-pre-wrap">那如果道具种类非常多呢？格子会不会不够用？</div>
+          </div>
+        </article>
+
+        <article data-testid="conversation-turn-4">
+          <div data-message-author-role="assistant" data-message-id="legacy-a2">
+            <div class="markdown result-streaming">
+              <p>可以按类别分页，下面是容量对照：</p>
+              <table>
+                <tbody>
+                  <tr>
+                    <th>方案</th>
+                    <th>容量</th>
+                  </tr>
+                  <tr>
+                    <td>格子</td>
+                    <td>40</td>
+                  </tr>
+                  <tr>
+                    <td>分页</td>
+                    <td>120</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+      </main>
+    </div>
+  </body>
+</html>

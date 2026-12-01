@@ -1,0 +1,182 @@
+<!doctype html>
+<!--
+  合成夹具：依据 GLM 站点 CSS 的选择器原文构造，不是真实页面快照。
+  仅用于验证选择器路径、正文根兜底与 Markdown 转换，不代表线上 DOM。
+  真实结构校准见 plan：assistant-message-item__content 是否覆盖全部 part-bubble。
+-->
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <title>架构讨论 - 智谱清言</title>
+  </head>
+  <body>
+    <aside class="sidebar-shell">
+      <section class="sidebar-recent">
+        <div
+          class="sidebar-recent__row sidebar-recent__row--selected"
+          role="button"
+          aria-label="[任务] 架构讨论"
+        >
+          <span class="sidebar-recent__row-title">[任务] 架构讨论</span>
+        </div>
+      </section>
+    </aside>
+
+    <main class="general-home__main">
+      <div class="chat-list">
+        <div class="messages-wrapper">
+          <div class="chat-list__message-row">
+            <div class="chat-list__message-main">
+              <div class="user-message-item">
+                <div class="user-message-item__content">
+                  <div class="user-message-item__text-bubble">
+                    <div class="user-message-item__text-content">
+                      我们先把数据库定下来，倾向 PostgreSQL。
+                    </div>
+                  </div>
+                  <div class="user-attachment-list">
+                    <div class="attachment-card">
+                      <a href="https://sfile.chatglm.cn/demo/spec.pdf">spec.pdf</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-list__message-row">
+            <div class="chat-list__message-main">
+              <div class="assistant-message-item assistant-message-item--general">
+                <div class="assistant-message-item__header">
+                  <span class="assistant-message-item__name">GLM</span>
+                  <span class="assistant-message-item__time">刚刚</span>
+                </div>
+                <div class="assistant-message-item__content">
+                  <div class="assistant-message-item__content-box">
+                    <div class="assistant-message-item__bubble-content">
+                      <div class="message-content-wrapper">
+                        <div class="part-bubble-container">
+                          <div class="part-bubble">
+                            <div class="think-part">
+                              <div class="think-header">
+                                <div class="think-title is-running">思考中</div>
+                                <div class="expand-arrow expanded"></div>
+                              </div>
+                              <div class="think-content">这段是思考内容，不应进入导出。</div>
+                            </div>
+                            <div class="tool-calls-part-container">
+                              <div class="tool-calls-part-name">调用工具：数据库选型</div>
+                            </div>
+                            <div class="markdown-body">
+                              <p>第一段正文：PostgreSQL 更适合事务一致性。</p>
+                              <pre class="code-block"><div class="code-line"><span class="line-number">1</span><span class="line-content">const a = 1;</span></div><div class="code-line"><span class="line-number">2</span><span class="line-content">console.log(a);</span></div></pre>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="part-bubble-container">
+                          <div class="part-bubble">
+                            <div class="markdown-body">
+                              <p>
+                                第二段正文：复杂度
+                                <eq>
+                                  <span class="katex"
+                                    ><annotation encoding="application/x-tex"
+                                      >O(n\log n)</annotation
+                                    ></span
+                                  >
+                                </eq>
+                                可以接受。
+                              </p>
+                              <div class="markdown-table-wrap">
+                                <table>
+                                  <thead>
+                                    <tr><th>方案</th><th>结论</th></tr>
+                                  </thead>
+                                  <tbody>
+                                    <tr><td>PostgreSQL</td><td>采用</td></tr>
+                                  </tbody>
+                                </table>
+                                <div class="markdown-table-copy">复制表格</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="part-bubble-container part-bubble-container--report">
+                          <div class="report-card">
+                            <span class="file-name">选型报告.pdf</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="assistant-message-item__actions">
+                    <button type="button">复制</button>
+                  </div>
+                  <div class="message-toolbar">
+                    <button type="button" class="message-toolbar__btn">点赞</button>
+                  </div>
+                  <div class="source-list-container">来源 3</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-list__message-row">
+            <div class="chat-list__message-main">
+              <div class="user-message-item">
+                <div class="user-message-item__content">
+                  <div class="user-message-item__text-bubble">
+                    <div class="user-message-item__text-content">那就按这个方案继续。</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-list__message-row">
+            <div class="chat-list__message-main">
+              <div class="assistant-message-item">
+                <div class="assistant-message-item__content">
+                  <div class="assistant-message-item__bubble-content">
+                    <div class="agent-output">
+                      <div class="todo-card">
+                        <div class="todo-status in_progress">进行中</div>
+                        <div class="todo-row">步骤一：生成迁移脚本</div>
+                      </div>
+                      <div class="agent-output-text-entry markdown-body">
+                        <p>任务正文：已经生成迁移脚本。</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="chat-footer">
+        <div class="chat-sender">
+          <div class="input-box-wrapper">
+            <div class="input-area">
+              <div class="upload-attachment-picker">
+                <input type="file" class="file-input" multiple />
+              </div>
+              <div class="el-textarea chat-textarea">
+                <textarea class="el-textarea__inner" placeholder="和我聊聊天吧～"></textarea>
+              </div>
+              <div class="action-bar">
+                <div class="send-action">
+                  <button type="button" class="send-button" aria-label="发送">发送</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
